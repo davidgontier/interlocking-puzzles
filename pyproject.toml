@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "interlocking-puzzles"
+description = "Difficult interlocking puzzles: a solver, a search, and files for 3D printers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "David Gontier" }]
+keywords = ["puzzle", "interlocking puzzle", "burr puzzle", "3D printing", "simulated annealing"]
+dependencies = ["numba>=0.59", "numpy>=1.24", "pillow>=10"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff"]
+
+[project.urls]
+Homepage = "https://www.ceremade.dauphine.fr/~gontier/Puzzles/InterlockingPuzzles/interlocking.html"
+Repository = "https://github.com/davidgontier/interlocking-puzzles"
+
+[tool.hatch.version]
+path = "src/interlocking/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/interlocking"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "NPY", "UP", "W"]

@@ -1,0 +1,233 @@
+[
+  {
+    "name": "01-printable",
+    "size": [
+      4,
+      4,
+      4
+    ],
+    "puzzle": "1322 3322 3311 1111  1121 1.21 1311 1111  0000 0022 03.0 0000  0000 0022 3322 0000",
+    "levels": [
+      5,
+      1,
+      1
+    ],
+    "burrtools": [
+      5,
+      1,
+      1
+    ],
+    "rotations": [
+      5,
+      1,
+      1
+    ],
+    "printable": true,
+    "designer": "David Gontier",
+    "date": "2019-10"
+  },
+  {
+    "name": "02-three-pieces",
+    "size": [
+      4,
+      4,
+      4
+    ],
+    "puzzle": "1100 0000 0220 0222  1002 2000 0.11 2222  1002 2220 0.10 1112  1122 1222 1200 1222",
+    "levels": [
+      10,
+      4
+    ],
+    "burrtools": [
+      10,
+      5
+    ],
+    "rotations": [
+      10,
+      4
+    ],
+    "printable": false,
+    "designer": "David Gontier",
+    "date": "2019-10"
+  },
+  {
+    "name": "03-large-cube",
+    "size": [
+      5,
+      5,
+      5
+    ],
+    "puzzle": "20000 20001 00001 00220 00000  11002 20111 20.12 0..22 00000  11202 111.2 2.1.2 220.2 22000  12202 1..02 1.102 222.2 22000  22222 12222 11202 11102 12222",
+    "levels": [
+      13,
+      9
+    ],
+    "burrtools": [
+      13,
+      9
+    ],
+    "rotations": [
+      13,
+      9
+    ],
+    "printable": false,
+    "designer": "David Gontier",
+    "date": "2020-03"
+  },
+  {
+    "name": "04-four-pieces",
+    "size": [
+      4,
+      4,
+      4
+    ],
+    "puzzle": "2233 2222 2321 3322  2003 00.1 0.11 0332  2203 2..1 1111 0332  2133 2133 2132 0332",
+    "levels": [
+      9,
+      4,
+      6
+    ],
+    "burrtools": [
+      9,
+      4,
+      6
+    ],
+    "rotations": [
+      9,
+      4,
+      6
+    ],
+    "printable": false,
+    "designer": "David Gontier",
+    "date": "2020-03"
+  },
+  {
+    "name": "05-three-pieces",
+    "size": [
+      4,
+      4,
+      4
+    ],
+    "puzzle": "1200 1200 1200 0222  1200 0..1 11.0 0022  1200 0..1 1111 0222  0002 0002 0002 0002",
+    "levels": [
+      15,
+      2
+    ],
+    "burrtools": [
+      15,
+      2
+    ],
+    "rotations": [
+      11,
+      4
+    ],
+    "printable": false,
+    "designer": "Claude, with the search of this repository",
+    "date": "2026-12"
+  },
+  {
+    "name": "06-four-pieces",
+    "size": [
+      4,
+      4,
+      4
+    ],
+    "puzzle": "0003 0023 0123 3333  3300 31.0 3122 3023  0002 01.2 3..3 3023  1112 0112 0002 3022",
+    "levels": [
+      12,
+      2,
+      2
+    ],
+    "burrtools": [
+      12,
+      2,
+      2
+    ],
+    "rotations": [
+      12,
+      2,
+      2
+    ],
+    "printable": false,
+    "designer": "Claude, with the search of this repository",
+    "date": "2026-12"
+  },
+  {
+    "name": "07-printable",
+    "size": [
+      4,
+      4,
+      4
+    ],
+    "puzzle": "1131 1331 3331 3331  1131 1..1 1.11 1111  0030 0.00 0220 0000  0030 0230 0230 0330",
+    "levels": [
+      7,
+      1,
+      4
+    ],
+    "burrtools": [
+      7,
+      1,
+      4
+    ],
+    "rotations": [
+      7,
+      1,
+      4
+    ],
+    "printable": true,
+    "designer": "Claude, with the search of this repository",
+    "date": "2026-12"
+  },
+  {
+    "name": "08-large-cube",
+    "size": [
+      5,
+      5,
+      5
+    ],
+    "puzzle": "22222 11112 11002 12002 12222  02222 22.11 2...2 110.2 11122  02222 22.01 12..2 1.0.2 10112  00220 20002 12022 1.012 00111  00200 00001 11011 10012 00122",
+    "levels": [
+      22,
+      5
+    ],
+    "burrtools": [
+      22,
+      5
+    ],
+    "rotations": [
+      22,
+      5
+    ],
+    "printable": false,
+    "designer": "Claude, with the search of this repository",
+    "date": "2026-12"
+  },
+  {
+    "name": "09-large-printable",
+    "size": [
+      5,
+      5,
+      5
+    ],
+    "puzzle": "33331 12231 33331 12231 33331  11111 12231 12..1 12211 12111  00000 00030 00030 0...0 02000  02030 0..30 0...0 02..0 02220  02330 02330 02330 02330 02220",
+    "levels": [
+      13,
+      3,
+      5
+    ],
+    "burrtools": [
+      13,
+      3,
+      5
+    ],
+    "rotations": [
+      13,
+      3,
+      5
+    ],
+    "printable": true,
+    "designer": "Claude, with the search of this repository",
+    "date": "2026-12"
+  }
+]
